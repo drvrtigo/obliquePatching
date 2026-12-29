@@ -1,6 +1,6 @@
 "use strict";
 // Bump for code, CSS, manifest, or icon updates; JSON-only edits need no bump.
-const VERSION = "1.2.0";
+const VERSION = "1.3.0";
 const BASE = self.registration.scope;
 const PREFIX = "patch-otherwise-" + encodeURIComponent(new URL(BASE).pathname) + "-";
 const CACHE = PREFIX + VERSION;
