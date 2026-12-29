@@ -2,10 +2,15 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#171917"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="obliquePatching">
-<meta name="description" content="Begin, explore, or disrupt a modular patch. Flip a card. Try an idea.">
+<meta name="description" content="Begin, explore, or disrupt a modular patch. Flip a card or deal a hand. Try an idea.">
 <title>obliquePatching</title><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icons/apple-touch-icon.png"><link rel="icon" type="image/png" href="./icons/icon-192.png"><link rel="stylesheet" href="./styles.css"><script src="./app.js" defer></script>
 </head><body><main>
 <header hidden><h1>obliquePatching</h1><p>Strategies for modular synthesis</p></header>
+<div class="modes views" role="group" aria-label="Choose a single card or a dealt hand">
+<button type="button" class="mode view" data-view="card" aria-pressed="true" disabled>Card</button>
+<button type="button" class="mode view" data-view="hand" aria-pressed="false" disabled>Hand</button>
+</div>
+<section id="card-view" aria-label="Single card">
 <div class="modes" role="group" aria-label="Choose the intent for your next card">
 <button type="button" class="mode" data-mode="begin" aria-pressed="true" title="Choose a practical starting point" disabled>Begin</button>
 <button type="button" class="mode" data-mode="explore" aria-pressed="false" title="Hear more in what is already happening" disabled>Explore</button>
@@ -17,6 +22,16 @@
 </span></button>
 <div class="actions"><button type="button" class="next" id="next" disabled><span id="next-label">New card ↗</span></button></div>
 <p class="hint" id="hint">Tap the card to flip · Space for a new card</p>
+</section>
+<section id="hand-view" aria-label="Dealt hand" hidden>
+<div class="actions"><button type="button" class="next" id="deal" disabled><span>Deal hand ↗</span></button></div>
+<h2 class="hand-heading">Build</h2>
+<ul class="hand-list" id="hand-build"></ul>
+<button type="button" class="shape-toggle" id="shape-toggle" aria-expanded="false" aria-controls="hand-shape-wrap" disabled>Shape the performance ▾</button>
+<div id="hand-shape-wrap" hidden><ul class="hand-list" id="hand-shape"></ul></div>
+<p class="hint">Tap a card for detail · Hold what you like, then deal again · Space deals</p>
+<p class="hint">Adapted from Victor Wooten’s ten elements of music.</p>
+</section>
 <p class="error" id="error" role="alert" hidden></p><div class="sr-only" id="announcement" role="status" aria-live="polite" aria-atomic="true"></div>
 <noscript><p>Please enable JavaScript to draw and flip cards.</p></noscript>
 </main></body></html>

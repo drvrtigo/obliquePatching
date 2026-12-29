@@ -1618,5 +1618,221 @@
     "category": "dynamics",
     "prompt": "Start with a sudden drop in level.",
     "detail": "Place one clear move to a quiet level halfway through a loop. Return to the original level at the start of the next pass."
+  },
+  {
+    "id": "b181",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a call and a longer answer.",
+    "detail": "Play a short call, then reply with a phrase twice as long. Use the same sound for both."
+  },
+  {
+    "id": "b182",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that begins on the offbeat.",
+    "detail": "Place the first event between beats and let the rest follow. Keep the pattern short enough to hear the entrance."
+  },
+  {
+    "id": "b183",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that never repeats exactly.",
+    "detail": "Change one event on each pass while keeping the rest the same. Let the variation drift slowly."
+  },
+  {
+    "id": "b184",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a held note and a quick answer.",
+    "detail": "Sustain one long event, then reply with a short burst. Leave a beat of silence between them."
+  },
+  {
+    "id": "b185",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that gets denser.",
+    "detail": "Add one more event on each pass until the phrase is full. Then stop or start again."
+  },
+  {
+    "id": "b186",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that thins out.",
+    "detail": "Begin full and remove one event per pass. Let the last pass be nearly silent."
+  },
+  {
+    "id": "b187",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that ends where it began.",
+    "detail": "Return to the opening pitch or gesture at the finish. Keep the middle simple."
+  },
+  {
+    "id": "b188",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase in three parts.",
+    "detail": "Give it a beginning, a middle, and an end, each with a different character. Keep the sound consistent."
+  },
+  {
+    "id": "b189",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a control you can repeat exactly.",
+    "detail": "Choose a knob, fader, or button you can return to the same position every time. Practice landing on it."
+  },
+  {
+    "id": "b190",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a gesture that speeds up.",
+    "detail": "Move one control slowly at first, then faster. Keep the motion smooth."
+  },
+  {
+    "id": "b191",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with one gesture per phrase.",
+    "detail": "Move a single control at each phrase boundary. Keep every other setting fixed."
+  },
+  {
+    "id": "b192",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a rehearsed transition.",
+    "detail": "Choose two settings and practice moving between them the same way each time."
+  },
+  {
+    "id": "b193",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with small, precise movements.",
+    "detail": "Limit a control to a narrow range. Practice making changes you can hear without overshooting."
+  },
+  {
+    "id": "b194",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a gesture you can stop halfway.",
+    "detail": "Move a control partway and hold it there. Let the in-between position become part of the sound."
+  },
+  {
+    "id": "b195",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start by playing along with your own pattern.",
+    "detail": "Run a short sequence and add a manual part on top. Keep your part simpler than the pattern."
+  },
+  {
+    "id": "b196",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with timing you tap in.",
+    "detail": "Tap a gate or clock input at a steady pace instead of using an internal clock. Aim for consistent spacing."
+  },
+  {
+    "id": "b197",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by humming the pulse.",
+    "detail": "Hum or tap the beat before patching it. Build the clock to match what you felt."
+  },
+  {
+    "id": "b198",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by finding the lowest note you hear.",
+    "detail": "Listen to the sound and sing its lowest pitch. Use that as your reference."
+  },
+  {
+    "id": "b199",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening for the strongest moment.",
+    "detail": "Play a simple loop and find where it feels strongest. Decide whether to keep that point or move it."
+  },
+  {
+    "id": "b200",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening for what is missing.",
+    "detail": "Play a basic loop and name one thing it lacks. Add only that."
+  },
+  {
+    "id": "b201",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by comparing two settings.",
+    "detail": "Set one control two ways and switch between them. Choose by ear, not by label."
+  },
+  {
+    "id": "b202",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening to the tail.",
+    "detail": "Trigger one event and follow it until it vanishes. Set the next event only after that."
+  },
+  {
+    "id": "b203",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening at a distance.",
+    "detail": "Lower the level and step back from the system. Decide what still reads clearly."
+  },
+  {
+    "id": "b204",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start with one sound and describe it.",
+    "detail": "Say in a few words what the sound is like. Build the patch toward that description."
   }
 ]
