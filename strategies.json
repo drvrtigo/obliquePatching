@@ -1305,5 +1305,393 @@
     ],
     "prompt": "Keep the rhythm. Replace everything it triggers.",
     "detail": "Preserve the pattern but route it toward different appropriate destinations. Test whether the identity lives in the timing rather than the sound."
+  },
+  {
+    "id": "s157",
+    "prompt": "Follow the decay to its end.",
+    "detail": "Wait until a sound has fully disappeared before touching anything. Notice what its last moments suggest.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s158",
+    "prompt": "Listen for the loudest thing you have not named.",
+    "detail": "Find the sound that dominates without being the lead. Decide whether it deserves that role.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s159",
+    "prompt": "Find the note the patch keeps implying.",
+    "detail": "Listen for a pitch that seems to pull the others toward it. Place it, or deliberately withhold it.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s160",
+    "prompt": "Hear the pattern as a bass line.",
+    "detail": "Move your attention to the lowest or slowest movement. Notice how it changes the whole patch.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s161",
+    "prompt": "Hear the patch as a conversation.",
+    "detail": "Decide which parts are speaking and which are replying. Change who speaks first.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s162",
+    "prompt": "Listen to one voice alone, then the rest.",
+    "detail": "Mute everything but one part, then bring the others back. Notice what that voice contributes.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s163",
+    "prompt": "Find where the groove sits.",
+    "detail": "Listen for whether the patch feels ahead of, on, or behind the beat. Nudge one timing by a small amount.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s164",
+    "prompt": "Ask what the patch wants to become.",
+    "detail": "Name a mood or role the sound suggests. Make one decision that supports it.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s165",
+    "prompt": "Bring the most interesting sound forward.",
+    "detail": "Find the part that holds your attention and give it more room or level. Let the others support it.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s166",
+    "prompt": "Let the filter tell you where to go.",
+    "detail": "Move the cutoff slowly and stop where the sound seems to open or close. Build around that point.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s167",
+    "prompt": "Listen for where the patch feels settled.",
+    "detail": "Find the moment that sounds most at rest. Decide whether to return to it or avoid it.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s168",
+    "prompt": "Turn one control slightly, then stop.",
+    "detail": "Make the smallest change you can hear. Wait through several cycles before judging it.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s169",
+    "prompt": "Look for the second melody.",
+    "detail": "Listen for a line formed by accents, overlaps, or overtones. Bring it forward slightly.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s170",
+    "prompt": "Find the phrase length by ear.",
+    "detail": "Count how many repeats it takes before you want a change. Let that number guide the next move.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s171",
+    "prompt": "Follow the brightest part of the sound.",
+    "detail": "Listen to where the upper harmonics move. Use that as the next place to adjust.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s172",
+    "prompt": "Hear what the effect is hiding.",
+    "detail": "Briefly lower the effect level and listen to the source. Decide how much covering the patch needs.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s173",
+    "prompt": "Find the shortest sound that still works.",
+    "detail": "Shorten an event until it almost loses its identity. Stop slightly before that point.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s174",
+    "prompt": "Find the longest sound that still works.",
+    "detail": "Lengthen a decay or gate until events begin to blur. Back off slightly.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s175",
+    "prompt": "Take one event out of every loop.",
+    "detail": "Remove a single step, note, or accent and listen to what the pattern implies in its place.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s176",
+    "prompt": "Let one sound lead for a minute.",
+    "detail": "Choose a voice and make every other decision answer it.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s177",
+    "prompt": "Notice where your attention wanders.",
+    "detail": "Follow it. The part that draws you away may be asking to move forward or to change.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s178",
+    "prompt": "Notice the direction of the energy.",
+    "detail": "Decide whether the patch feels rising, steady, or falling. Support that direction or contradict it deliberately.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s179",
+    "prompt": "Move one element closer.",
+    "detail": "Raise its level or reduce its processing slightly so it feels nearer. Listen to the balance shift.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s180",
+    "prompt": "Move one element farther away.",
+    "detail": "Lower its level or add a little ambience. Listen for what the rest of the patch gains.",
+    "modes": [
+      "explore"
+    ]
+  },
+  {
+    "id": "s181",
+    "prompt": "Do the opposite of your habit.",
+    "detail": "Notice what you usually do at this stage of a patch and do not do it.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s182",
+    "prompt": "Remove the loudest element.",
+    "detail": "Mute it and see which part steps forward.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s183",
+    "prompt": "Replace the scale with three notes.",
+    "detail": "Choose three pitches only and rebuild the melody from them.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s184",
+    "prompt": "Play it half as fast.",
+    "detail": "Halve the tempo or clock rate. Listen for what still works.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s185",
+    "prompt": "Play it twice as fast.",
+    "detail": "Double the clock rate and lower the level if needed. Decide whether it becomes a new rhythm or a texture.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s186",
+    "prompt": "Change the waveform and leave everything else.",
+    "detail": "Swap the main source waveform without changing any other setting. Listen to what the patch asks of the new sound.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s187",
+    "prompt": "Swap which voice plays high and low.",
+    "detail": "Exchange the registers of two parts. Notice how their roles change.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s188",
+    "prompt": "Make the busiest part the quietest.",
+    "detail": "Lower its level until it supports instead of leads.",
+    "modes": [
+      "disrupt",
+      "explore"
+    ]
+  },
+  {
+    "id": "s189",
+    "prompt": "Make the quiet part the lead.",
+    "detail": "Raise its level or give it a clearer role. Let the former lead step back.",
+    "modes": [
+      "disrupt",
+      "explore"
+    ]
+  },
+  {
+    "id": "s190",
+    "prompt": "Stop the sequence and play by hand.",
+    "detail": "Mute the sequenced pitch and perform a few notes manually. Let your timing replace the grid.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s191",
+    "prompt": "Invert the contour.",
+    "detail": "Turn a rising phrase into a falling one, or the reverse. Keep the rhythm the same.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s192",
+    "prompt": "Delete the second half.",
+    "detail": "Keep only the first half of the pattern. Listen to how the loop feels at half length.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s193",
+    "prompt": "Stop earlier than you want to.",
+    "detail": "End the patch as soon as it works. Resist adding another layer.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s194",
+    "prompt": "Let it be wrong for a long stretch.",
+    "detail": "Leave a bothersome element unchanged for a long stretch before deciding what to do.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s195",
+    "prompt": "Make a smaller version.",
+    "detail": "Reduce the patch to its three most important elements. Keep only what you cannot remove.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s196",
+    "prompt": "Double the length of the loop.",
+    "detail": "Extend the sequence and see what unfolds in the added time.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s197",
+    "prompt": "Add one thing that does not belong.",
+    "detail": "Introduce a contrasting sound at a low level. Keep it only if it earns a place.",
+    "modes": [
+      "disrupt",
+      "explore"
+    ]
+  },
+  {
+    "id": "s198",
+    "prompt": "Change the meter.",
+    "detail": "Move from groups of four to groups of three or five. Keep the sounds the same.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s199",
+    "prompt": "Change the home note.",
+    "detail": "Keep the same pitches but treat a different note as the center. Listen to how the character changes.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s200",
+    "prompt": "Replace the loudest accent with silence.",
+    "detail": "Remove the strongest event and leave its space empty. Listen to what fills the gap.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s201",
+    "prompt": "Make a mistake on purpose.",
+    "detail": "Change one event unexpectedly, then decide whether to keep it.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s202",
+    "prompt": "Break the symmetry.",
+    "detail": "Make one repeat longer or shorter than the others. Let the irregularity become part of the pattern.",
+    "modes": [
+      "disrupt"
+    ]
+  },
+  {
+    "id": "s203",
+    "prompt": "Remove all the pitch changes.",
+    "detail": "Hold one pitch and let rhythm, tone, and dynamics carry the material.",
+    "modes": [
+      "disrupt",
+      "explore"
+    ]
+  },
+  {
+    "id": "s204",
+    "prompt": "Work only on the ending.",
+    "detail": "Spend the next few minutes on how the patch stops. Let that decision reshape the rest.",
+    "modes": [
+      "disrupt"
+    ]
   }
 ]

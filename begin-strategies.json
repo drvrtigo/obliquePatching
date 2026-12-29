@@ -1078,5 +1078,545 @@
     "category": "movement",
     "prompt": "Start with no modulation.",
     "detail": "Set the sound using fixed controls and a simple note pattern. Add movement only after the starting tone is clear."
+  },
+  {
+    "id": "b121",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a two-bar phrase.",
+    "detail": "Choose a phrase that lasts two bars before it repeats. Give it a clear beginning, middle, and end."
+  },
+  {
+    "id": "b122",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that asks a question.",
+    "detail": "End on a note or gesture that feels unresolved. Keep the first version simple so the open ending is easy to hear."
+  },
+  {
+    "id": "b123",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with three repeats and an answer.",
+    "detail": "Repeat a short figure three times, then change one event on the fourth pass. Keep the sound the same so the change stands out."
+  },
+  {
+    "id": "b124",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that rises and falls.",
+    "detail": "Shape pitch or loudness so it climbs, peaks, and returns. Keep the rhythm simple so the arc is clear."
+  },
+  {
+    "id": "b125",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a breath between phrases.",
+    "detail": "Leave a gap after each phrase before the next begins. Set the length of the gap by ear."
+  },
+  {
+    "id": "b126",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase shorter than the bar.",
+    "detail": "Use a three-beat gesture in a four-beat bar and leave the last beat open. Let the remainder shape the phrasing."
+  },
+  {
+    "id": "b127",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that ends early.",
+    "detail": "Cut the final event short or leave it out. Let the phrase finish before the loop does."
+  },
+  {
+    "id": "b128",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with one long phrase.",
+    "detail": "Stretch a single idea across four bars. Limit the material so the shape of the whole phrase stays easy to follow."
+  },
+  {
+    "id": "b129",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a part you play by hand.",
+    "detail": "Choose one voice to trigger or pitch manually. Let everything else support what your hand does."
+  },
+  {
+    "id": "b130",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with one control under your hand.",
+    "detail": "Pick a single knob or fader as your performance control. Keep the other settings fixed while you learn its range."
+  },
+  {
+    "id": "b131",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a manual gate.",
+    "detail": "Open and close a gate with a button or key rather than a clock. Practice keeping the timing and the length consistent."
+  },
+  {
+    "id": "b132",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a pitch you set by hand.",
+    "detail": "Use a keyboard, touch plate, or knob to choose pitch live. Keep the sound simple while you learn the intervals."
+  },
+  {
+    "id": "b133",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with one slow, steady movement.",
+    "detail": "Sweep one control gradually over a long time. Aim for evenness rather than a dramatic change."
+  },
+  {
+    "id": "b134",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with fixed settings and one gesture.",
+    "detail": "Leave every control alone except one. Repeat that gesture until you can make it consistently."
+  },
+  {
+    "id": "b135",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with two hands, two jobs.",
+    "detail": "Give one hand timing or pitch and the other tone or level. Keep each job simple."
+  },
+  {
+    "id": "b136",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a part you can play without looking.",
+    "detail": "Arrange the controls you need within easy reach. Practice finding them by touch."
+  },
+  {
+    "id": "b137",
+    "modes": [
+      "begin"
+    ],
+    "category": "emotion",
+    "prompt": "Start with a calm patch.",
+    "detail": "Choose slow movement, soft attacks, and plenty of space. Keep every event unhurried."
+  },
+  {
+    "id": "b138",
+    "modes": [
+      "begin"
+    ],
+    "category": "emotion",
+    "prompt": "Start with a tense patch.",
+    "detail": "Use a narrow pitch range, repeated notes, and a slightly insistent pulse. Keep levels moderate and resist adding layers."
+  },
+  {
+    "id": "b139",
+    "modes": [
+      "begin"
+    ],
+    "category": "emotion",
+    "prompt": "Start with something playful.",
+    "detail": "Use short events, bouncy accents, and an uneven rhythm. Allow one small surprise in the pattern."
+  },
+  {
+    "id": "b140",
+    "modes": [
+      "begin"
+    ],
+    "category": "emotion",
+    "prompt": "Start with something wistful.",
+    "detail": "Use a slower tempo, a minor or modal tonal center, and gentle articulation. Let the phrases fall more than they rise."
+  },
+  {
+    "id": "b141",
+    "modes": [
+      "begin"
+    ],
+    "category": "emotion",
+    "prompt": "Start with something confident.",
+    "detail": "Use a firm attack, a steady pulse, and a clear low note. Make each decision and hold to it."
+  },
+  {
+    "id": "b142",
+    "modes": [
+      "begin"
+    ],
+    "category": "emotion",
+    "prompt": "Start with something restless.",
+    "detail": "Keep a steady pulse but vary the accents or note choices on each pass. Do not let it fully settle."
+  },
+  {
+    "id": "b143",
+    "modes": [
+      "begin"
+    ],
+    "category": "emotion",
+    "prompt": "Start with something spacious.",
+    "detail": "Use sparse events, long decays, and wide gaps between sounds. Let the silence do part of the work."
+  },
+  {
+    "id": "b144",
+    "modes": [
+      "begin"
+    ],
+    "category": "emotion",
+    "prompt": "Start with something intimate.",
+    "detail": "Keep the sound close, quiet, and dry, with small movements. Build it for one listener."
+  },
+  {
+    "id": "b145",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening to the room.",
+    "detail": "Spend a minute in the room before making a sound. Decide what the first sound should answer."
+  },
+  {
+    "id": "b146",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start with one sound and listen for four cycles.",
+    "detail": "Let a simple loop repeat before changing anything. Decide what it needs only after hearing it."
+  },
+  {
+    "id": "b147",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by matching a pitch.",
+    "detail": "Tune one oscillator by ear to a reference tone or another instrument. Listen for the beating to slow as the pitches approach."
+  },
+  {
+    "id": "b148",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start with something you can sing.",
+    "detail": "Choose a short melody you can hum back. Build it into the patch afterward."
+  },
+  {
+    "id": "b149",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by answering a sound.",
+    "detail": "Play a short sound and respond with a related one. Leave space between the call and the answer."
+  },
+  {
+    "id": "b150",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start at the quietest useful level.",
+    "detail": "Lower the monitoring level until details are only just clear. Build the patch there."
+  },
+  {
+    "id": "b151",
+    "modes": [
+      "begin"
+    ],
+    "category": "tone",
+    "prompt": "Start with a bright tone.",
+    "detail": "Choose a waveform or filter setting with plenty of upper harmonics. Keep the level moderate while you shape it."
+  },
+  {
+    "id": "b152",
+    "modes": [
+      "begin"
+    ],
+    "category": "tone",
+    "prompt": "Start with a dark tone.",
+    "detail": "Close a low-pass filter until the sound is warm and rounded but still clear. Keep the voice audible."
+  },
+  {
+    "id": "b153",
+    "modes": [
+      "begin"
+    ],
+    "category": "tone",
+    "prompt": "Start with a hollow tone.",
+    "detail": "Try a square wave with a gentle low-pass filter. Listen for the hollow quality of its odd harmonics."
+  },
+  {
+    "id": "b154",
+    "modes": [
+      "begin"
+    ],
+    "category": "tone",
+    "prompt": "Start with a rough tone.",
+    "detail": "Mix a little noise with an oscillator and keep the noise low. Raise it only until the texture changes."
+  },
+  {
+    "id": "b155",
+    "modes": [
+      "begin"
+    ],
+    "category": "tone",
+    "prompt": "Start with a vowel-like tone.",
+    "detail": "Use a resonant band-pass filter on a harmonically rich source. Move its center slowly and keep the level moderate."
+  },
+  {
+    "id": "b156",
+    "modes": [
+      "begin"
+    ],
+    "category": "tone",
+    "prompt": "Start with a bell-like tone.",
+    "detail": "Use a quick percussive envelope and a resonant or FM source with moderate modulation. Let the tail ring."
+  },
+  {
+    "id": "b157",
+    "modes": [
+      "begin"
+    ],
+    "category": "pitch",
+    "prompt": "Work in A Dorian.",
+    "detail": "Use A, B, C, D, E, F#, and G. Treat A as home and begin with a short phrase."
+  },
+  {
+    "id": "b158",
+    "modes": [
+      "begin"
+    ],
+    "category": "pitch",
+    "prompt": "Work in E Dorian.",
+    "detail": "Use E, F#, G, A, B, C#, and D. Keep E as the center and start with a few notes."
+  },
+  {
+    "id": "b159",
+    "modes": [
+      "begin"
+    ],
+    "category": "pitch",
+    "prompt": "Work in C Mixolydian.",
+    "detail": "Use C, D, E, F, G, A, and Bb. Make C home and listen for the flat seventh."
+  },
+  {
+    "id": "b160",
+    "modes": [
+      "begin"
+    ],
+    "category": "pitch",
+    "prompt": "Work in Bb major.",
+    "detail": "Use Bb, C, D, Eb, F, G, and A. Establish Bb before extending the phrase."
+  },
+  {
+    "id": "b161",
+    "modes": [
+      "begin"
+    ],
+    "category": "pitch",
+    "prompt": "Work in A Lydian.",
+    "detail": "Use A, B, C#, D#, E, F#, and G#. Return to A and listen for the raised fourth."
+  },
+  {
+    "id": "b162",
+    "modes": [
+      "begin"
+    ],
+    "category": "pitch",
+    "prompt": "Work in D Phrygian.",
+    "detail": "Use D, Eb, F, G, A, Bb, and C. Keep D as the center and listen for the flat second."
+  },
+  {
+    "id": "b163",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Set the tempo to 100 BPM.",
+    "detail": "Use 100 BPM as the quarter-note pulse. Start with one event per beat."
+  },
+  {
+    "id": "b164",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Set the tempo to 60 BPM.",
+    "detail": "Use 60 BPM, one beat per second. Let each event have room to finish before the next."
+  },
+  {
+    "id": "b165",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Start with a six-step sequence.",
+    "detail": "Use six steps at a steady rate. Listen to whether it feels like two groups of three or three groups of two."
+  },
+  {
+    "id": "b166",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Start with a four-step sequence.",
+    "detail": "Use four steps at a steady rate. Choose a small set of pitches and let it repeat."
+  },
+  {
+    "id": "b167",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Start with three against two.",
+    "detail": "Fit three evenly spaced events against two across the same span. Use two clearly different sounds and keep both simple."
+  },
+  {
+    "id": "b168",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Start with hits on steps 1, 3, and 6.",
+    "detail": "Use an eight-step loop and activate only steps 1, 3, and 6. Keep the sounds identical at first."
+  },
+  {
+    "id": "b169",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with gates half a step long.",
+    "detail": "Set each gate to about half the time between clock steps. Listen to the gap this creates."
+  },
+  {
+    "id": "b170",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with gates that fill the step.",
+    "detail": "Make each gate last nearly the whole step so the notes connect. Keep the pitches simple."
+  },
+  {
+    "id": "b171",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with a percussive attack on every note.",
+    "detail": "Use a very fast attack so each event begins with a clear click or snap. Keep the level conservative."
+  },
+  {
+    "id": "b172",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with a soft attack on every note.",
+    "detail": "Use a short but audible rise at the start of each event. Let notes grow into the pattern rather than strike it."
+  },
+  {
+    "id": "b173",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with every other step silent.",
+    "detail": "Mute alternate steps in a pattern. Give each event equal room."
+  },
+  {
+    "id": "b174",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with a long rest at the end.",
+    "detail": "Leave the last quarter of the loop silent. Set the other events to fit before it."
+  },
+  {
+    "id": "b175",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with sound only on the first and last beats.",
+    "detail": "Place events on the opening and closing beats of a bar. Leave the middle open."
+  },
+  {
+    "id": "b176",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with a loop that is mostly silence.",
+    "detail": "Put only one or two events in a long loop. Let the empty time define the pacing."
+  },
+  {
+    "id": "b177",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with a soft first note.",
+    "detail": "Make the first event of each phrase quieter than the rest. Keep everything else even."
+  },
+  {
+    "id": "b178",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with loud, soft, soft.",
+    "detail": "Repeat a three-event pattern with one stronger event followed by two quieter ones. Keep the pitches the same."
+  },
+  {
+    "id": "b179",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with the loudest note last.",
+    "detail": "Build a phrase that saves its strongest event for the end. Keep the earlier events comparable."
+  },
+  {
+    "id": "b180",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with a sudden drop in level.",
+    "detail": "Place one clear move to a quiet level halfway through a loop. Return to the original level at the start of the next pass."
   }
 ]
