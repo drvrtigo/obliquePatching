@@ -1834,5 +1834,977 @@
     "category": "listening",
     "prompt": "Start with one sound and describe it.",
     "detail": "Say in a few words what the sound is like. Build the patch toward that description."
+  },
+  {
+    "id": "b205",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Set the tempo to 90 BPM.",
+    "detail": "Use 90 BPM as the quarter-note pulse. Begin with a steady pattern of simple events."
+  },
+  {
+    "id": "b206",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Set the tempo to 110 BPM.",
+    "detail": "Use 110 BPM as the quarter-note pulse. Place one event on each beat before adding anything else."
+  },
+  {
+    "id": "b207",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Set the tempo to 70 BPM.",
+    "detail": "Use 70 BPM, a slow pulse. Let each event settle before the next arrives."
+  },
+  {
+    "id": "b208",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Set the tempo to 130 BPM.",
+    "detail": "Use 130 BPM and keep the pattern sparse. Let the speed come from the pulse rather than the density."
+  },
+  {
+    "id": "b209",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Start with an eight-step sequence.",
+    "detail": "Use eight steps at a steady rate. Choose a few pitches and let them repeat."
+  },
+  {
+    "id": "b210",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Start with a nine-step sequence.",
+    "detail": "Use nine steps and listen for three groups of three. Keep the sound the same on every step."
+  },
+  {
+    "id": "b211",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Start with a twelve-step sequence.",
+    "detail": "Use twelve steps and listen for groups of two, three, four, or six. Choose the grouping by ear."
+  },
+  {
+    "id": "b212",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Start with hits on steps 1, 2, and 5.",
+    "detail": "Use an eight-step loop and activate only steps 1, 2, and 5. Keep the sounds identical."
+  },
+  {
+    "id": "b213",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Start with one hit every three beats.",
+    "detail": "Place a single event on every third beat so it drifts across the bar. Keep the sound simple."
+  },
+  {
+    "id": "b214",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Start with a missing downbeat.",
+    "detail": "Leave the first step of the loop empty and place the other events as usual. Let the gap shape the pulse."
+  },
+  {
+    "id": "b215",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Start with four against three.",
+    "detail": "Fit four evenly spaced events against three across the same span. Use two clearly different sounds."
+  },
+  {
+    "id": "b216",
+    "modes": [
+      "begin"
+    ],
+    "category": "rhythm",
+    "prompt": "Start with a rhythm and a pitch pattern of different lengths.",
+    "detail": "Use a four-step rhythm with a three-step pitch pattern. Let the combination take time to repeat."
+  },
+  {
+    "id": "b217",
+    "modes": [
+      "begin"
+    ],
+    "category": "feel",
+    "prompt": "Start with a laid-back pulse.",
+    "detail": "Place events slightly after the beat. Keep the delay small and consistent."
+  },
+  {
+    "id": "b218",
+    "modes": [
+      "begin"
+    ],
+    "category": "feel",
+    "prompt": "Start with a pushed pulse.",
+    "detail": "Place events slightly ahead of the beat. Keep the push small so the pulse stays clear."
+  },
+  {
+    "id": "b219",
+    "modes": [
+      "begin"
+    ],
+    "category": "feel",
+    "prompt": "Start with a shuffle.",
+    "detail": "Use a long-short pattern across each beat. Keep the pitches simple so the lilt is clear."
+  },
+  {
+    "id": "b220",
+    "modes": [
+      "begin"
+    ],
+    "category": "feel",
+    "prompt": "Start with a double-time feel.",
+    "detail": "Keep the tempo and add events at twice the rate. Leave the underlying pulse easy to hear."
+  },
+  {
+    "id": "b221",
+    "modes": [
+      "begin"
+    ],
+    "category": "feel",
+    "prompt": "Start with a pulse that breathes.",
+    "detail": "Let the timing loosen and tighten slightly across a phrase. Keep the changes small."
+  },
+  {
+    "id": "b222",
+    "modes": [
+      "begin"
+    ],
+    "category": "emotion",
+    "prompt": "Start with something stubborn.",
+    "detail": "Choose a pattern that insists on repeating. Resist the urge to change it."
+  },
+  {
+    "id": "b223",
+    "modes": [
+      "begin"
+    ],
+    "category": "emotion",
+    "prompt": "Start with something weightless.",
+    "detail": "Use light tones, high registers, and gentle attacks. Leave plenty of air."
+  },
+  {
+    "id": "b224",
+    "modes": [
+      "begin"
+    ],
+    "category": "emotion",
+    "prompt": "Start with something ceremonial.",
+    "detail": "Choose slow, deliberate events with a sense of occasion. Keep the pitches few and clear."
+  },
+  {
+    "id": "b225",
+    "modes": [
+      "begin"
+    ],
+    "category": "emotion",
+    "prompt": "Start with something uneasy.",
+    "detail": "Place events slightly off the pulse or outside the scale. Keep the level modest."
+  },
+  {
+    "id": "b226",
+    "modes": [
+      "begin"
+    ],
+    "category": "emotion",
+    "prompt": "Start with something hopeful.",
+    "detail": "Choose a rising shape and a bright tone. Let the phrase lean toward its next step."
+  },
+  {
+    "id": "b227",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that leans on its last note.",
+    "detail": "Hold or accent the final event of the phrase. Keep the rest even."
+  },
+  {
+    "id": "b228",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that begins with a pickup.",
+    "detail": "Place one or two short events before the downbeat. Let the phrase land on the first beat."
+  },
+  {
+    "id": "b229",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase and an equal rest.",
+    "detail": "Play a phrase, then leave the same length of silence. Keep both lengths steady."
+  },
+  {
+    "id": "b230",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that slows down.",
+    "detail": "Stretch the gaps between events as the phrase goes on. Keep the pitches simple."
+  },
+  {
+    "id": "b231",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that speeds up.",
+    "detail": "Bring events closer together as the phrase goes on. Return to the slow version at the next start."
+  },
+  {
+    "id": "b232",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that echoes itself.",
+    "detail": "Repeat the last two events at the end of the phrase. Keep the repeat quieter if you can."
+  },
+  {
+    "id": "b233",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that overlaps the next.",
+    "detail": "Begin the next phrase before the last has finished. Keep the overlap short so both stay audible."
+  },
+  {
+    "id": "b234",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with two phrases of different lengths.",
+    "detail": "Make one phrase two bars and the other three. Alternate them and listen to how the loop feels."
+  },
+  {
+    "id": "b235",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase built on one pitch.",
+    "detail": "Stay on a single note and shape the phrase with rhythm alone. Add a second pitch only if needed."
+  },
+  {
+    "id": "b236",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that climbs in steps.",
+    "detail": "Raise the pitch one scale step per event. Stop at the top and begin again."
+  },
+  {
+    "id": "b237",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that falls in steps.",
+    "detail": "Lower the pitch one scale step per event. Stop at the bottom and begin again."
+  },
+  {
+    "id": "b238",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that leaps and settles.",
+    "detail": "Make one large jump in pitch, then move in small steps. Let the leap be the only surprise."
+  },
+  {
+    "id": "b239",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that changes in the middle.",
+    "detail": "Change one event in the center of the phrase while the rest repeats. Keep the change small."
+  },
+  {
+    "id": "b240",
+    "modes": [
+      "begin"
+    ],
+    "category": "phrasing",
+    "prompt": "Start with a phrase that stops mid-gesture.",
+    "detail": "End the phrase before the gesture is complete, then begin again. Let the interruption become part of the phrase."
+  },
+  {
+    "id": "b241",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with one finger and one control.",
+    "detail": "Use a single finger to move a control. Practice making repeatable moves."
+  },
+  {
+    "id": "b242",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a gesture at two speeds.",
+    "detail": "Practice the same movement slowly, then quickly. Notice what changes in the sound."
+  },
+  {
+    "id": "b243",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a hands-off section.",
+    "detail": "Let the patch run untouched for a few bars, then make one move. Notice what the stillness sets up."
+  },
+  {
+    "id": "b244",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a gesture that lands on the beat.",
+    "detail": "Time a control move to land exactly on a beat. Repeat until it feels natural."
+  },
+  {
+    "id": "b245",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a gesture that lands late.",
+    "detail": "Time a control move slightly after the beat. Keep the delay consistent."
+  },
+  {
+    "id": "b246",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a controlled reset.",
+    "detail": "Choose a safe starting position for the controls and return to it between takes. Practice the return as part of the performance."
+  },
+  {
+    "id": "b247",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a part you can play with one hand.",
+    "detail": "Arrange the patch so one hand can cover everything. Keep the controls close together."
+  },
+  {
+    "id": "b248",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a control you touch only twice.",
+    "detail": "Limit yourself to two moves of one control in a phrase. Make each one count."
+  },
+  {
+    "id": "b249",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a slow handoff between two controls.",
+    "detail": "Fade one control down as you bring another up. Keep the total level steady."
+  },
+  {
+    "id": "b250",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a gesture practiced with the sound off.",
+    "detail": "Rehearse the movement with the output muted, then repeat it with the sound on. Aim for the same shape both times."
+  },
+  {
+    "id": "b251",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a rhythm you tap by hand.",
+    "detail": "Tap a gate input in a simple pattern. Keep the pattern short enough to repeat."
+  },
+  {
+    "id": "b252",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a loop you can interrupt.",
+    "detail": "Let a pattern run and mute or unmute it by hand. Practice clean entrances and exits."
+  },
+  {
+    "id": "b253",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a consistent touch.",
+    "detail": "Play each note or tap with the same pressure and timing. Aim for even results across the phrase."
+  },
+  {
+    "id": "b254",
+    "modes": [
+      "begin"
+    ],
+    "category": "technique",
+    "prompt": "Start with a slip you keep.",
+    "detail": "When a move goes slightly wrong, repeat it on purpose. See whether it earns a place in the part."
+  },
+  {
+    "id": "b255",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with a very short gate.",
+    "detail": "Set the gate length to a tiny fraction of the step. Listen for a tick rather than a note."
+  },
+  {
+    "id": "b256",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with gates longer than the step.",
+    "detail": "Set gates to outlast the clock step so events overlap or hold. Listen to how the next trigger behaves."
+  },
+  {
+    "id": "b257",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with a fast attack and a fast release.",
+    "detail": "Use short settings for both. Keep the level modest."
+  },
+  {
+    "id": "b258",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with a slow attack and a slow release.",
+    "detail": "Use long settings for both so every event swells and fades. Leave enough space for them."
+  },
+  {
+    "id": "b259",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with a pure decay.",
+    "detail": "Set sustain to zero and shape the sound with decay alone. Choose a decay time that suits the tempo."
+  },
+  {
+    "id": "b260",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with accented attacks.",
+    "detail": "Make the first moment of selected notes brighter or louder. Keep the other attacks soft."
+  },
+  {
+    "id": "b261",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with a ghost note.",
+    "detail": "Place a very quiet event next to a normal one. Keep it soft enough to feel rather than hear."
+  },
+  {
+    "id": "b262",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with a note that opens and closes.",
+    "detail": "Open the filter at the start of each note and close it as the note decays. Match the movement to the gate."
+  },
+  {
+    "id": "b263",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with a staccato bass and a legato lead.",
+    "detail": "Give the low voice short gates and the upper voice long ones. Keep the pitches simple."
+  },
+  {
+    "id": "b264",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with a release that rings into the next note.",
+    "detail": "Set the release long enough to overlap the following event. Listen to how the tails blend."
+  },
+  {
+    "id": "b265",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with a gate that varies by step.",
+    "detail": "Give every step its own gate length. Keep the pitches the same so the lengths stand out."
+  },
+  {
+    "id": "b266",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with a clipped last note.",
+    "detail": "Shorten the final event of each phrase. Keep the others full length."
+  },
+  {
+    "id": "b267",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with a swell into every note.",
+    "detail": "Use a slow attack and a short release. Let each event rise and cut off."
+  },
+  {
+    "id": "b268",
+    "modes": [
+      "begin"
+    ],
+    "category": "articulation",
+    "prompt": "Start with a click before the tone.",
+    "detail": "Add a brief, sharp transient at the start of each note. Keep it quiet enough to support the tone."
+  },
+  {
+    "id": "b269",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with a loud first note.",
+    "detail": "Make the first event of each phrase the strongest. Keep the others even."
+  },
+  {
+    "id": "b270",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with accents on the offbeats.",
+    "detail": "Place the strongest events between the beats. Keep the downbeats lighter."
+  },
+  {
+    "id": "b271",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with a crescendo over four bars.",
+    "detail": "Raise the level gradually across four bars, then return to the start."
+  },
+  {
+    "id": "b272",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with two levels only.",
+    "detail": "Choose a loud level and a quiet level and use nothing in between. Keep the switch clear."
+  },
+  {
+    "id": "b273",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with one very quiet event.",
+    "detail": "Place a single event much quieter than the rest. Let it draw the ear in."
+  },
+  {
+    "id": "b274",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with a narrow dynamic range.",
+    "detail": "Keep every event within a tight range. Listen for small differences."
+  },
+  {
+    "id": "b275",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with a wide dynamic range.",
+    "detail": "Use both very quiet and very loud events. Keep the loudest at a safe level."
+  },
+  {
+    "id": "b276",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with a level that follows the pitch.",
+    "detail": "Make higher notes louder and lower notes softer, or the reverse. Keep the rule consistent."
+  },
+  {
+    "id": "b277",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with a fade within each bar.",
+    "detail": "Let the level drift down across each bar and reset at the start of the next."
+  },
+  {
+    "id": "b278",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with a swell before the downbeat.",
+    "detail": "Raise the level just before the first beat of each bar. Let the downbeat land at the peak."
+  },
+  {
+    "id": "b279",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with an accent that moves.",
+    "detail": "Shift the accent one step each time through the loop. Keep everything else even."
+  },
+  {
+    "id": "b280",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with the quiet part first.",
+    "detail": "Begin at a low level and hold it for a while. Raise it only when the pattern feels settled."
+  },
+  {
+    "id": "b281",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with a volume you ride by hand.",
+    "detail": "Control the level manually through a phrase. Keep the other settings fixed."
+  },
+  {
+    "id": "b282",
+    "modes": [
+      "begin"
+    ],
+    "category": "dynamics",
+    "prompt": "Start with a level that dips on the beat.",
+    "detail": "Lower a sound briefly on each beat and let it recover. Keep the dip subtle."
+  },
+  {
+    "id": "b283",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with a pause before the downbeat.",
+    "detail": "Leave a gap right before the first beat of the bar. Let the silence set up the return."
+  },
+  {
+    "id": "b284",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with a two-bar rest.",
+    "detail": "Play a phrase, then leave two bars empty. Let the silence feel intentional."
+  },
+  {
+    "id": "b285",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with a very short delay.",
+    "detail": "Use an echo only a few milliseconds long to thicken the sound. Keep it subtle."
+  },
+  {
+    "id": "b286",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with a delay that fills the gaps.",
+    "detail": "Set the delay time so the repeats land between events. Keep the feedback low."
+  },
+  {
+    "id": "b287",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with one sound on each side.",
+    "detail": "Place two voices at opposite sides of the stereo field. Keep each part simple."
+  },
+  {
+    "id": "b288",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with a centered sound and a wide effect.",
+    "detail": "Keep the dry sound in the middle and send only the effect wide."
+  },
+  {
+    "id": "b289",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with reverb on the last note only.",
+    "detail": "Send only the final event of a phrase to the reverb. Keep the other events dry."
+  },
+  {
+    "id": "b290",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with a sound that feels close.",
+    "detail": "Keep it dry and fairly loud, with little reverb. Aim for a sense of nearness."
+  },
+  {
+    "id": "b291",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with a sound that feels distant.",
+    "detail": "Lower the level, soften the high end, and add a little reverb. Aim for a sense of distance."
+  },
+  {
+    "id": "b292",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with gaps of different lengths.",
+    "detail": "Vary the silence between events. Keep the events themselves identical."
+  },
+  {
+    "id": "b293",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with silence on the downbeat.",
+    "detail": "Leave the first beat of every bar empty. Let the other events carry the pulse."
+  },
+  {
+    "id": "b294",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with one sound filling the space.",
+    "detail": "Use a single sustained sound with a wide, slow effect. Add nothing else until it feels full."
+  },
+  {
+    "id": "b295",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with a part that drops out.",
+    "detail": "Mute one voice for a few bars, then bring it back. Notice what the room feels like without it."
+  },
+  {
+    "id": "b296",
+    "modes": [
+      "begin"
+    ],
+    "category": "space",
+    "prompt": "Start with a dense loop that thins out.",
+    "detail": "Fill the loop with events, then remove them one by one. Stop when the space feels right."
+  },
+  {
+    "id": "b297",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by following one voice.",
+    "detail": "Choose one part and listen to it alone for a full loop. Notice what it does that you missed."
+  },
+  {
+    "id": "b298",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening to the quietest part.",
+    "detail": "Find the softest sound in the patch and follow it. Decide whether it is doing enough."
+  },
+  {
+    "id": "b299",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by counting the loop.",
+    "detail": "Count the beats or steps aloud until the loop feels clear. Adjust the patch to match what you count."
+  },
+  {
+    "id": "b300",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening to the attack.",
+    "detail": "Focus on the very first moment of each event. Decide whether it fits the rest."
+  },
+  {
+    "id": "b301",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by closing your eyes.",
+    "detail": "Listen to one loop without looking at the modules. Decide on one change before you touch anything."
+  },
+  {
+    "id": "b302",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening for a pattern within the pattern.",
+    "detail": "Play a sequence and listen for a hidden rhythm or melody. Bring it out."
+  },
+  {
+    "id": "b303",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening to the space between notes.",
+    "detail": "Focus on the silence rather than the sound. Decide whether it feels right."
+  },
+  {
+    "id": "b304",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening on a different speaker.",
+    "detail": "Switch to headphones or another speaker and listen again. Notice what changes."
+  },
+  {
+    "id": "b305",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening for the highest sound.",
+    "detail": "Find the highest note or the brightest part. Decide whether it is too prominent."
+  },
+  {
+    "id": "b306",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening for repetition.",
+    "detail": "Notice what repeats and what does not. Change the part that repeats too much."
+  },
+  {
+    "id": "b307",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening for a mismatch.",
+    "detail": "Find where two sounds do not quite fit. Decide whether to fix it or keep it."
+  },
+  {
+    "id": "b308",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening for the loudest sound.",
+    "detail": "Find which part dominates. Decide whether it should."
+  },
+  {
+    "id": "b309",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by tapping along.",
+    "detail": "Tap the beat without thinking. See whether your tapping matches the patch."
+  },
+  {
+    "id": "b310",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by imitating the sound.",
+    "detail": "Sing or tap the main part back. Notice what you missed."
+  },
+  {
+    "id": "b311",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by staying with one note.",
+    "detail": "Hold a single note and listen for a long time. Notice how it changes."
+  },
+  {
+    "id": "b312",
+    "modes": [
+      "begin"
+    ],
+    "category": "listening",
+    "prompt": "Start by listening before touching anything.",
+    "detail": "Let the patch run for a full minute without changes. Decide on one move before you touch a control."
   }
 ]
